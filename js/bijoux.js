@@ -3910,7 +3910,7 @@ const bijoux = [
       "img/noel/boule-graphique/5.jpg"
     ],
     "disponible": "oui",
-    "desc": ""
+    "desc": "Boule de perles tissées, dans des dégradés de mauve , pour donner une autre couleur à vos décorations."
   },
   {
     "id": "noel--boule-patchwok",
