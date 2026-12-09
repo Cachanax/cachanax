@@ -31,7 +31,7 @@
       <li><a href="ateliers.html">Ateliers</a></li>
       <li><a href="contact.html" class="active">Contact</a></li>
     </ul>
-    <a href="contact.html" class="nav-cta">S'inscrire à un atelier</a>
+    <a href="contact.html?atelier=1" class="nav-cta">Réserver un atelier</a>
   </nav>
 
   <!-- Hero contact -->
@@ -73,11 +73,46 @@
 				<label for="sujet">Sujet</label>
 				<select id="sujet" name="sujet">
 				  <option value="">Choisir…</option>
-				  <option value="Atelier">S'inscrire à un atelier</option>
+				  <option value="Atelier">Réserver un atelier</option>
+				  <option value="Bon cadeau">Offrir un atelier (bon cadeau)</option>
 				  <option value="Création">En savoir plus sur une création</option>
-				  <option value="Prochaines dates">Recevoir les prochaines dates</option>
 				  <option value="Autre">Autre</option>
 				</select>
+			  </div>
+
+			  <!-- Questions affichées seulement quand le sujet est « Réserver un atelier » -->
+			  <div class="form-atelier" id="form-atelier" hidden>
+				<div class="form-group">
+				  <label for="personnes">Nombre de personnes</label>
+				  <select id="personnes" name="personnes">
+					<option value="1">1 (seul·e)</option>
+					<option value="2">2</option>
+					<option value="3">3</option>
+					<option value="4">4</option>
+				  </select>
+				</div>
+
+				<div class="form-group">
+				  <span class="form-label">Vos disponibilités</span>
+				  <div class="choix">
+					<label><input type="checkbox" name="dispo" value="Semaine"> Semaine</label>
+					<label><input type="checkbox" name="dispo" value="Week-end"> Week-end</label>
+					<label><input type="checkbox" name="dispo" value="Matin"> Matin</label>
+					<label><input type="checkbox" name="dispo" value="Après-midi"> Après-midi</label>
+				  </div>
+				</div>
+
+				<div class="form-group">
+				  <span class="form-label">Matériel</span>
+				  <div class="choix">
+					<label><input type="radio" name="materiel" value="Fourni (+10 €)" checked> Fourni (+10 €)</label>
+					<label><input type="radio" name="materiel" value="J'apporte le mien"> J'apporte le mien</label>
+				  </div>
+				</div>
+
+				<div class="choix" id="choix-groupe">
+				  <label><input type="checkbox" name="groupe" id="groupe" value="Oui"> Prévenez-moi quand un petit groupe se forme</label>
+				</div>
 			  </div>
 
 			  <div class="form-group">
@@ -139,8 +174,8 @@
 
       <div class="newsletter-box">
         <p>
-          💌 <strong>Recevoir les dates d'atelier par email ?</strong><br>
-          Mentionnez-le dans votre message, je vous ajouterai à ma liste de diffusion.
+          💌 <strong>Date d'atelier à votre convenance</strong><br>
+          Indiquez vos disponibilités, je vous propose une date. Seul(e) ? Cochez la case, je vous préviens dès qu'un petit groupe se forme.
         </p>
       </div>
 
@@ -158,18 +193,34 @@
   </footer>
 
   <script>
-  // Pré-remplit le formulaire quand on vient d'un atelier (?atelier=…) ou d'une fiche bijou (?creation=…)
+  // Affiche les questions « atelier » seulement quand le sujet est « Réserver un atelier »
+  const sujet = document.getElementById('sujet');
+  const blocAtelier = document.getElementById('form-atelier');
+  const majAtelier = () => {
+    const actif = sujet.value === 'Atelier';
+    blocAtelier.hidden = !actif;
+    blocAtelier.querySelectorAll('input, select').forEach(c => c.disabled = !actif);
+  };
+  sujet.addEventListener('change', majAtelier);
+
+  // Pré-remplit le formulaire quand on vient de la page ateliers (?atelier=… / ?cadeau=1) ou d'une fiche bijou (?creation=…)
   const params = new URLSearchParams(location.search);
   const atelier = params.get('atelier');
   if (atelier) {
-    document.getElementById('sujet').value = 'Atelier';
-    document.getElementById('message').value = "Bonjour, je souhaite m'inscrire à l'atelier du " + atelier.charAt(0).toLowerCase() + atelier.slice(1) + '.';
+    sujet.value = 'Atelier';
+    if (atelier === 'seul') document.getElementById('groupe').checked = true;
+    document.getElementById('message').value = 'Bonjour, je souhaite réserver un atelier.';
+  }
+  if (params.get('cadeau')) {
+    sujet.value = 'Bon cadeau';
+    document.getElementById('message').value = 'Bonjour, je souhaite offrir un atelier.';
   }
   const creation = params.get('creation');
   if (creation) {
     document.getElementById('sujet').value = 'Création';
     document.getElementById('message').value = 'Bonjour, je souhaite en savoir plus sur « ' + creation + ' ».';
   }
+  majAtelier();
   </script>
 <script>
 // ===== Envoi du formulaire =====
@@ -198,6 +249,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const donnees = new FormData(form);
     donnees.delete('site_web');
+    // Regroupe les disponibilités cochées sur une seule ligne dans l'email
+    const dispos = donnees.getAll('dispo');
+    donnees.delete('dispo');
+    if (form.sujet.value === 'Atelier') donnees.append('disponibilites', dispos.join(', ') || 'non précisé');
     donnees.append('access_key', CLE_WEB3FORMS);
     donnees.append('subject', 'Cachanax.com : ' + (form.sujet.value || 'nouveau message') + ' – ' + form.prenom.value);
     donnees.append('from_name', 'Site Cachanax');
@@ -212,6 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const resultat = await reponse.json();
       if (!resultat.success) throw new Error(resultat.message);
       form.reset();
+      majAtelier();
       statut.textContent = 'Merci, votre message a bien été envoyé ! Je vous réponds au plus tôt.';
       statut.className = 'form-status ok';
     } catch (err) {

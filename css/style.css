@@ -1023,3 +1023,38 @@ footer {
 .galerie-hero p + p { margin-top: 0.6rem; }
 @media (max-width: 900px) { .galerie-hero-deco { height: 80%; left: 1rem; opacity: 0.9; } }
 @media (max-width: 640px) { .galerie-hero-deco { display: none; } }
+
+/* ════════ Réservation des ateliers (sans date fixe) ════════ */
+#reserver { scroll-margin-top: 80px; padding-bottom: 2.5rem; }
+.etapes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.etape {
+  background: var(--rose-pale); border: 1px solid var(--rose-light);
+  border-radius: var(--radius); padding: 1.4rem 1.5rem;
+}
+.etape-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 50%; margin-bottom: 0.75rem;
+  background: var(--rose); color: var(--white); font-weight: 500; font-size: 0.95rem;
+}
+.etape h3, .reserver-encart h3 {
+  font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 400;
+  color: var(--rose-darker); margin-bottom: 0.35rem;
+}
+.etape p, .reserver-encart p { font-size: 0.9rem; color: var(--text-muted); }
+.reserver-plus { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem; }
+.reserver-encart {
+  border: 1px dashed var(--rose-mid); border-radius: var(--radius); padding: 1.2rem 1.5rem;
+}
+.reserver-encart p { margin-bottom: 0.5rem; }
+
+/* ── Questions « atelier » du formulaire de contact ── */
+.form-atelier { display: flex; flex-direction: column; gap: 1rem; padding: 1.1rem 1.25rem; background: var(--rose-pale); border: 1px solid var(--rose-light); border-radius: var(--radius-sm); }
+.form-atelier[hidden] { display: none; }
+.form-label { font-size: 0.8rem; font-weight: 500; color: var(--rose-dark); letter-spacing: 0.04em; }
+.choix { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+.choix label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.88rem; color: var(--text); cursor: pointer; }
+.choix input { accent-color: var(--rose); }
+
+@media (max-width: 768px) {
+  .etapes, .reserver-plus { grid-template-columns: 1fr; }
+}

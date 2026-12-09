@@ -191,6 +191,43 @@
    "img/colliers/boucles-noir-et-rouge/3.jpg"
   ]
  },
+ "colliers--boule-smiley": {
+  "sources": [
+   [
+    "20250124_170523.jpg",
+    2307373,
+    1744822083
+   ],
+   [
+    "20250124_171220.jpg",
+    1874333,
+    1744822083
+   ],
+   [
+    "20250124_171356.jpg",
+    2310165,
+    1744822083
+   ],
+   [
+    "20250127_125459.jpg",
+    912158,
+    1744822082
+   ],
+   [
+    "20250127_125513.jpg",
+    718301,
+    1744822082
+   ],
+   "auto"
+  ],
+  "photos": [
+   "img/colliers/boule-smiley/1.jpg",
+   "img/colliers/boule-smiley/2.jpg",
+   "img/colliers/boule-smiley/3.jpg",
+   "img/colliers/boule-smiley/4.jpg",
+   "img/colliers/boule-smiley/5.jpg"
+  ]
+ },
  "colliers--bouquet-vert-et-marron": {
   "sources": [
    [

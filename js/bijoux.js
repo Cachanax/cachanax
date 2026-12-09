@@ -97,6 +97,22 @@ const bijoux = [
     "desc": ""
   },
   {
+    "id": "colliers--boule-smiley",
+    "titre": "Boule smiley",
+    "categorie": "Colliers",
+    "dossier": "Boule smiley",
+    "vignette": "img/colliers/boule-smiley/1.jpg",
+    "photos": [
+      "img/colliers/boule-smiley/1.jpg",
+      "img/colliers/boule-smiley/2.jpg",
+      "img/colliers/boule-smiley/3.jpg",
+      "img/colliers/boule-smiley/4.jpg",
+      "img/colliers/boule-smiley/5.jpg"
+    ],
+    "disponible": "non",
+    "desc": ""
+  },
+  {
     "id": "colliers--bouquet-vert-et-marron",
     "titre": "Bouquet vert et marron",
     "categorie": "Colliers",
@@ -364,7 +380,7 @@ const bijoux = [
       "img/colliers/etoile-bleue/2.jpg",
       "img/colliers/etoile-bleue/3.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Collier de 50 cm avec un pendentif composé d'une étoile en perles. L'étoile est en 3 dimensions et fait 4 cm de diamètre."
   },
   {
@@ -865,7 +881,7 @@ const bijoux = [
       "img/colliers/marguerite/3.jpg",
       "img/colliers/marguerite/4.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Une pierre reconstituée de couleur jaune est suspendue au bout d'un tissage en macramé alternant perles swarovski blanches opaques et fil nylon. Ce collier est ajustable entre 39 et 45 com cm gràace à sa chaînette et son fermoi à ressort."
   },
   {
@@ -2369,7 +2385,7 @@ const bijoux = [
       "img/boucles-d-oreilles/bo-triangle-rouge/2.jpg",
       "img/boucles-d-oreilles/bo-triangle-rouge/3.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Triangle de perles Miyuki orné de toupies Swarovski pour un éclat de lumière."
   },
   {
@@ -2646,7 +2662,7 @@ const bijoux = [
       "img/boucles-d-oreilles/fleur-rouge/3.jpg",
       "img/boucles-d-oreilles/fleur-rouge/4.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Petite fleur en perles sur crochet doré. Modèle réalisable en atelier."
   },
   {
@@ -3213,7 +3229,7 @@ const bijoux = [
       "img/divers/berlingot-a-tresor/4.jpg",
       "img/divers/berlingot-a-tresor/5.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Tissage de perles plié pour former un berlingot, doublé de tissu et avec une fermeture éclair pour le fermer. Il peut contenir des écouteurs, ou tout autre petit objet à protéger dans un sac."
   },
   {
@@ -3273,7 +3289,7 @@ const bijoux = [
       "img/divers/boule-smiley/4.jpg",
       "img/divers/boule-smiley/5.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Boule en bois recouverte de perles représentant 1 visage joyeux ou un visage amoureux avec des lunettes de soleil, selon le côté affiché. Cette boule peut être suspendue comme un marqueur d'humeur , mais elle vous fera toujours sourire."
   },
   {
@@ -3312,7 +3328,7 @@ const bijoux = [
       "img/divers/chat-porte-cle/2.jpg",
       "img/divers/chat-porte-cle/3.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": ""
   },
   {
@@ -3665,7 +3681,7 @@ const bijoux = [
       "img/divers/porte-cles-chat-marron/3.jpg",
       "img/divers/porte-cles-chat-marron/4.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Chat Recto verso, en 3D."
   },
   {
@@ -4354,7 +4370,7 @@ const bijoux = [
       "img/noel/ourson-noel/4.jpg",
       "img/noel/ourson-noel/5.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Ourson tissé en perles, en 3D, habillé en père noël. Il s'agit d'un objet décoratif, qui peut être suspendu dans le sapin ou juste posé. Les bras et les jambes sont articulés."
   },
   {
@@ -4369,7 +4385,7 @@ const bijoux = [
       "img/noel/pendentif-flocon/3.jpg",
       "img/noel/pendentif-flocon/4.jpg"
     ],
-    "disponible": "oui",
+    "disponible": "non",
     "desc": "Pendentif à suspendre en décoration de Noël, dans le sapin ou selon votre goût."
   },
   {

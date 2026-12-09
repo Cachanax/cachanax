@@ -30,7 +30,7 @@
       <li><a href="ateliers.html" class="active">Ateliers</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="contact.html" class="nav-cta">S'inscrire à un atelier</a>
+    <a href="contact.html?atelier=1" class="nav-cta">Réserver un atelier</a>
   </nav>
 
   <!-- En-tête -->
@@ -40,14 +40,12 @@
     </div>
     <div class="hero-inner">
 
-      <!-- ↓↓↓ MODIFIEZ ICI le texte de l'en-tête ↓↓↓ -->
       <span class="hero-tag fade-up">Ateliers · Lentilly (69)</span>
-      <h1 class="fade-up-2">Une bulle intemporelle </em></h1>
-      <p class="hero-desc fade-up-3">Le tissage de perles est un art ancestral qui permet de créer des pièces uniques et personnalisées. Venez découvrir cette technique fascinante et repartez avec votre propre création !</p>
-      <!-- ↑↑↑ FIN DU TEXTE ↑↑↑ -->
+      <h1 class="fade-up-2">Une bulle intemporelle </h1>
+      <p class="hero-desc fade-up-3">Le tissage de perles et le macramé sont des arts ancestraux qui permettent de créer des pièces uniques et personnalisées. Venez découvrir ou perfectionner l'une de ces techniques, et repartez avec votre propre création !</p>
 
       <div class="groupe-boutons fade-up-3">
-        <a href="#dates" class="btn-primary">Voir les prochaines dates →</a>
+        <a href="#reserver" class="btn-primary">Réserver mon atelier →</a>
         <a href="contact.html" class="btn-outline">Me contacter</a>
       </div>
     </div>
@@ -57,18 +55,16 @@
   <section class="presentation deroulement">
     <div class="presentation-texte">
 
-    <!-- ↓↓↓ MODIFIEZ ICI le déroulement d'un atelier ↓↓↓ -->
     <div class="section-header">
       <span class="section-label">Déroulement</span>
-      <h2 class="section-title">Seul(e) ou entre ami</h2>
+      <h2 class="section-title">Seul(e) ou entre amis</h2>
     </div>
     <div class="deroulement-texte">
       <p>Venez passer un moment hors de votre quotidien. </p>
-	  <p>Je vous accompagne dans la réalisation du modèle de votre choix, que vous soyez une perleuse débutante ou confirmée.</p>
-      <p>L'atelier se déroule à mon domicile à Lentilly. Chaque participant a son propre espace de travail avec lumière et tapis de perlage.</p>
-	  <p>A la fin de l'atelier, chacun repart avec son oeuvre, et, si besoin, le matériel pour terminer.</p>
+	  <p>Que ce soit avec des perles ou du macramé, je vous accompagne dans la réalisation du modèle de votre choix, que vous soyez débutante ou confirmée.</p>
+      <p>L'atelier se déroule à mon domicile à Lentilly. Chaque participant a son propre espace de travail avec lumière et tapis de perlage ou plateau de macramé.</p>
+	  <p>À la fin de l'atelier, chacun repart avec son œuvre, et, si besoin, le matériel pour terminer.</p>
     </div>
-    <!-- ↑↑↑ FIN DU TEXTE ↑↑↑ -->
 
     </div>
     <div class="presentation-video">
@@ -79,13 +75,48 @@
     </div>
   </section>
 
-  <!-- Prochaines dates (se modifient dans js/agenda.js) -->
-  <section class="section section-dates" id="dates">
+  <!-- Réserver : la date se choisit ensemble -->
+  <section class="section section-dates" id="reserver">
+
     <div class="section-header">
-      <span class="section-label">Agenda</span>
-      <h2 class="section-title">Prochains ateliers</h2>
+      <span class="section-label">Réserver</span>
+      <h2 class="section-title">Vous choisissez la date</h2>
     </div>
-    <div class="ateliers-grid" id="listeAteliers"></div>
+
+    <div class="etapes">
+      <div class="etape">
+        <span class="etape-num">1</span>
+        <h3>Seul(e) ou à plusieurs</h3>
+        <p>Venez seul(e) ou réunissez jusqu'à 4 personnes.</p>
+      </div>
+      <div class="etape">
+        <span class="etape-num">2</span>
+        <h3>Vos disponibilités</h3>
+        <p>Indiquez dans le formulaire les jours et moments qui vous conviennent.</p>
+      </div>
+      <div class="etape">
+        <span class="etape-num">3</span>
+        <h3>Je vous propose une date</h3>
+        <p>Je reviens vers vous pour fixer le créneau ensemble.</p>
+      </div>
+    </div>
+
+    <div class="reserver-plus">
+      <div class="reserver-encart">
+        <h3>Seul(e) ?</h3>
+        <p>Je vous préviens dès qu'un petit groupe se forme.</p>
+        <a href="contact.html?atelier=seul" class="atelier-inscription">Être prévenu(e) →</a>
+      </div>
+      <div class="reserver-encart">
+        <h3>Offrir un atelier</h3>
+        <p>Un bon cadeau sans date : la personne choisit son moment.</p>
+        <a href="contact.html?cadeau=1" class="atelier-inscription">Demander un bon cadeau →</a>
+      </div>
+    </div>
+
+    <div class="groupe-boutons">
+      <a href="contact.html?atelier=1" class="btn-primary">Envoyer ma demande →</a>
+    </div>
   </section>
 
   <!-- Infos pratiques -->
@@ -143,9 +174,9 @@
   <div class="contact-band">
     <div class="contact-band-text">
       <h2>Envie de participer à un atelier ?</h2>
-      <p>Envoyez-moi un email, je vous réponds rapidement.</p>
+      <p>Envoyez-moi vos disponibilités, je vous réponds rapidement.</p>
     </div>
-    <a href="contact.html" class="btn-white">✉ Écrire un message</a>
+    <a href="contact.html?atelier=1" class="btn-white">✉ Réserver mon atelier</a>
   </div>
 
   <!-- Footer -->
@@ -158,11 +189,8 @@
     <span class="footer-copy">© 2026 Cachanax</span>
   </footer>
 
-  <script src="js/agenda.js"></script>
-  <script src="js/agenda-affichage.js"></script>
   <script src="js/photos-ateliers.js"></script>
   <script>
-  afficherAteliers('listeAteliers');
 
   // Photos des ateliers
   (function () {

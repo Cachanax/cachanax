@@ -69,7 +69,7 @@
       <li><a href="ateliers.html">Ateliers</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="contact.html" class="nav-cta">S'inscrire à un atelier</a>
+    <a href="contact.html?atelier=1" class="nav-cta">Réserver un atelier</a>
   </nav>
 
   <!-- Hero -->
@@ -94,13 +94,11 @@
   <section class="presentation">
     <div class="presentation-texte">
 
-      <!-- ↓↓↓ MODIFIEZ ICI votre texte de présentation ↓↓↓ -->
       <span class="section-label">Bienvenue</span>
       <h2 class="section-title"> Qui suis-je ?</h2>
-      <p>Je suis Catherine Papin, et je suis très fière de vous présenter ici mes créations en perles et en fil.</p>
+      <p>Je suis Catherine Papin, et je vous présente mes créations en perles et en fil.</p>
       <p>Je crée depuis le début des années 2000, tout d'abord avec des toupies Swarovski, puis le micro-macramé pour glisser vers les perles de petites tailles très calibrées, ce qui me permet des créations différentes.</p>
-      <p>J'anime des ateliers pour vous permettre de réaliser vous même votre bijou, ou découvrir une technique de tissage, aussi bien en perles qu'en macramé.</p>
-	  <!-- ↑↑↑ FIN DU TEXTE ↑↑↑ -->
+      <p>J'anime des ateliers pour vous permettre de réaliser vous-même votre bijou, ou découvrir une technique de tissage, aussi bien en perles qu'en macramé.</p>
 
     </div>
     <div class="presentation-portrait">
@@ -120,8 +118,12 @@
         <div class="agenda-liste" id="listeExpositions"></div>
       </div>
       <div class="agenda-col">
-        <h3 class="agenda-titre">Prochains ateliers</h3>
-        <div class="agenda-liste" id="listeAteliers"></div>
+        <h3 class="agenda-titre">Ateliers</h3>
+        <div class="atelier-card expo-card">
+          <div class="atelier-date">À la date de votre choix</div>
+          <div class="atelier-info">Seul(e) ou jusqu'à 4 personnes, chez moi à Lentilly. Envoyez-moi vos disponibilités, je vous propose une date.</div>
+        </div>
+
         <a href="ateliers.html" class="btn-outline agenda-lien">Découvrir les ateliers →</a>
       </div>
     </div>
@@ -132,7 +134,7 @@
     <div class="contact-band-text">
       <h2>Envie de participer à un atelier ?</h2>
     </div>
-    <a href="contact.html" class="btn-white">✉ Écrire un message</a>
+    <a href="contact.html?atelier=1" class="btn-white">✉ Réserver mon atelier</a>
   </div>
 
   <!-- Footer -->
@@ -147,7 +149,7 @@
 
   <script src="js/agenda.js"></script>
   <script src="js/agenda-affichage.js"></script>
-  <script>afficherExpositions('listeExpositions'); afficherAteliers('listeAteliers');</script>
+  <script>afficherExpositions('listeExpositions');</script>
 
 </body>
 </html>
